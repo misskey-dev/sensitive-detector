@@ -8,11 +8,11 @@ allowBuilds:
   onnxruntime-node: true
 
 catalog:
-  "@biomejs/biome": 2.6.8
+  "@biomejs/biome": 2.6.10
   "@hono/node-server": 2.1.11
-  "@types/node": 22.20.5
+  "@types/node": 22.20.7
   "@types/pngjs": 6.0.5
-  hono: 4.13.20
+  hono: 4.13.23
   onnxruntime-node: 1.31.1
   pino: 10.4.0
   pino-pretty: 13.2.0
@@ -20,7 +20,7 @@ catalog:
   tsdown: 0.23.7
   tsx: 4.23.15
   typescript: 7.0.2
-  vitest: 5.1.1
+  vitest: 5.1.2
 
 # onnxruntime-node はプラットフォーム別のネイティブバイナリを含む。
 # pnpm 10 はデフォルトで依存のビルドスクリプトを実行しないため、明示的に許可する。
